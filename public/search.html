@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Rides - CarPool</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🚗 CarPool</h1>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="notifications.html" id="notifLink">
+                    Notifications <span id="notifBadge" class="badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="search-container">
+            <h2>Find a Ride</h2>
+            
+            <form id="searchForm" class="search-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>From</label>
+                        <input type="text" id="searchFrom" placeholder="Starting location">
+                    </div>
+                    <div class="form-group">
+                        <label>To</label>
+                        <input type="text" id="searchTo" placeholder="Destination">
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" id="searchDate">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Search</button>
+                </div>
+                
+                <div class="filters-row">
+                    <div class="form-group">
+                        <label>Sort By</label>
+                        <select id="sortBy" onchange="searchRides()">
+                            <option value="">Default</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="time">Departure Time</option>
+                            <option value="rating">Driver Rating</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Min Price (₹)</label>
+                        <input type="number" id="minPrice" placeholder="0" onchange="searchRides()">
+                    </div>
+                    <div class="form-group">
+                        <label>Max Price (₹)</label>
+                        <input type="number" id="maxPrice" placeholder="1000" onchange="searchRides()">
+                    </div>
+                    <div class="form-group">
+                        <label>Min Seats</label>
+                        <input type="number" id="minSeats" min="1" placeholder="1" onchange="searchRides()">
+                    </div>
+                </div>
+            </form>
+            
+            <div id="ridesContainer" class="rides-list">
+                <p class="info-msg">Enter search criteria to find rides</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="toast.js"></script>
+    <script src="search.js"></script>
+</body>
+</html>

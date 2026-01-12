@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1767196677940",
+    "rideId": "1767196573386",
+    "userId": "1767196672364",
+    "seats": 1,
+    "status": "confirmed",
+    "canReview": false,
+    "createdAt": "2025-12-31T15:57:57.940Z"
+  },
+  {
+    "id": "1767380189573",
+    "rideId": "1767196573386",
+    "userId": "1767380031508",
+    "seats": 1,
+    "status": "cancelled",
+    "canReview": false,
+    "createdAt": "2026-01-02T18:56:29.573Z",
+    "cancelReason": "Aise hi"
+  },
+  {
+    "id": "1767380290585",
+    "rideId": "1767380162970",
+    "userId": "1767380274021",
+    "seats": 1,
+    "status": "confirmed",
+    "canReview": false,
+    "createdAt": "2026-01-02T18:58:10.585Z"
+  },
+  {
+    "id": "1768118499450",
+    "rideId": "1768118336196",
+    "userId": "1768118437103",
+    "seats": 1,
+    "status": "cancelled",
+    "canReview": false,
+    "createdAt": "2026-01-11T08:01:39.450Z"
+  },
+  {
+    "id": "1768119878149",
+    "rideId": "1768119839695",
+    "userId": "1768118437103",
+    "seats": 1,
+    "status": "confirmed",
+    "canReview": false,
+    "createdAt": "2026-01-11T08:24:38.149Z"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1768118302938",
+    "name": "Anupam Mishra",
+    "email": "anupamm6291@gmail.com",
+    "password": "anupam11",
+    "phone": "9528323509",
+    "bio": "",
+    "profilePicture": "👤",
+    "preferences": {
+      "music": false,
+      "smoking": true,
+      "pets": false
+    },
+    "rating": 0,
+    "reviewCount": 0,
+    "isAdmin": false,
+    "isBlocked": false,
+    "createdAt": "2026-01-11T07:58:22.938Z"
+  },
+  {
+    "id": "1768120485397",
+    "name": "Mausam Singh",
+    "email": "mausam123@gmail.com",
+    "password": "mausam1234",
+    "phone": "9978000512",
+    "bio": "",
+    "profilePicture": "/uploads/1768120503915-327314157.jpg",
+    "preferences": {
+      "music": false,
+      "smoking": false,
+      "pets": false
+    },
+    "rating": 0,
+    "reviewCount": 0,
+    "greenScore": 0,
+    "badges": [],
+    "ridesOffered": 0,
+    "ridesCompleted": 0,
+    "isAdmin": false,
+    "isBlocked": false,
+    "createdAt": "2026-01-11T08:34:45.397Z"
+  }
+]

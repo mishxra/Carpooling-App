@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - CarPool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🚗 CarPool</h1>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="notifications.html" id="notifLink">
+                    Notifications <span id="notifBadge" class="badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="profile-container">
+            <div class="profile-header">
+                <div class="profile-pic-container">
+                    <div id="profilePicDisplay" class="profile-pic">👤</div>
+                    <input type="file" id="galleryInput" accept="image/*" style="display: none;" onchange="handlePhotoUpload(event)">
+                    <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display: none;" onchange="handlePhotoUpload(event)">
+                    <div class="photo-buttons">
+                        <button onclick="document.getElementById('galleryInput').click();" class="btn btn-small btn-secondary">📁 Gallery</button>
+                        <button onclick="document.getElementById('cameraInput').click();" class="btn btn-small btn-primary">📷 Camera</button>
+                        <button onclick="changeProfilePic()" class="btn btn-small btn-secondary">😀 Emoji</button>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h2 id="profileName">Loading...</h2>
+                    <div class="rating-display">
+                        <span id="ratingStars">☆☆☆☆☆</span>
+                        <span id="ratingText">(0 reviews)</span>
+                    </div>
+                    <p id="profileEmail"></p>
+                    
+                    <!-- Green Score Display -->
+                    <div class="green-score-display">
+                        <div class="green-score-card">
+                            <span class="green-icon">🌱</span>
+                            <div>
+                                <div class="green-score-value" id="greenScore">0 kg</div>
+                                <div class="green-score-label">CO2 Saved</div>
+                            </div>
+                        </div>
+                        <div class="rides-count-card">
+                            <span class="rides-icon">🚗</span>
+                            <div>
+                                <div class="rides-count-value" id="ridesOffered">0</div>
+                                <div class="rides-count-label">Rides Offered</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Badges Display -->
+                    <div class="badges-section">
+                        <h3>🏆 Achievements</h3>
+                        <div id="badgesContainer" class="badges-container">
+                            <p class="info-msg">No badges earned yet. Keep riding!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('info')">Profile Info</button>
+                <button class="tab" onclick="showTab('reviews')">Reviews</button>
+            </div>
+            
+            <!-- Profile Info Tab -->
+            <div id="infoTab" class="tab-content">
+                <form id="profileForm">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Bio</label>
+                        <textarea id="bio" rows="4" placeholder="Tell others about yourself..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Preferences</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="music">
+                                🎵 Likes music during rides
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="smoking">
+                                🚭 No smoking
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="pets">
+                                🐾 Pets friendly
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <p class="success-msg" id="successMsg"></p>
+                </form>
+            </div>
+            
+            <!-- Reviews Tab -->
+            <div id="reviewsTab" class="tab-content" style="display: none;">
+                <div id="reviewsList">
+                    <p class="info-msg">Loading reviews...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="toast.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>

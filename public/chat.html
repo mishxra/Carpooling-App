@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - CarPool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🚗 CarPool</h1>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="notifications.html" id="notifLink">
+                    Notifications <span id="notifBadge" class="badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="chat-container">
+            <div class="chat-sidebar">
+                <h2>Messages</h2>
+                <div id="chatList" class="chat-list">
+                    <p class="info-msg">Loading chats...</p>
+                </div>
+            </div>
+            
+            <div class="chat-main">
+                <div id="chatPlaceholder" class="chat-placeholder">
+                    <div class="chat-placeholder-icon">💬</div>
+                    <h3>Select a conversation</h3>
+                    <p>Choose a chat from the list to start messaging</p>
+                </div>
+                
+                <div id="chatWindow" class="chat-window" style="display: none;">
+                    <div class="chat-header">
+                        <div class="chat-user-info">
+                            <div class="chat-user-pic" id="chatUserPic">👤</div>
+                            <div>
+                                <h3 id="chatUserName">User</h3>
+                                <p id="chatRideInfo">Ride info</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="chatMessages" class="chat-messages">
+                        <!-- Messages will be loaded here -->
+                    </div>
+                    
+                    <form id="messageForm" class="chat-input">
+                        <input type="text" id="messageInput" placeholder="Type a message..." required>
+                        <button type="submit" class="btn btn-primary">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="toast.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>

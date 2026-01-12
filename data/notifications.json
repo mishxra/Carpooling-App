@@ -1,0 +1,162 @@
+[
+  {
+    "id": "17671965733910.6510942909070332",
+    "userId": "1767196536305",
+    "title": "Ride created successfully",
+    "message": "Your ride from Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 has been created.",
+    "read": false,
+    "createdAt": "2025-12-31T15:56:13.391Z"
+  },
+  {
+    "id": "17671966779410.30703179463880903",
+    "userId": "1767196672364",
+    "title": "Booking Confirmed",
+    "message": "Your booking for Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 is confirmed.",
+    "read": true,
+    "createdAt": "2025-12-31T15:57:57.941Z"
+  },
+  {
+    "id": "17671966779410.946849477629151",
+    "userId": "1767196536305",
+    "title": "New Booking",
+    "message": "Anupam Mishra booked 1 seat(s) for your ride from Kailashi Hospital, Meerut to Galgotias University.",
+    "read": false,
+    "createdAt": "2025-12-31T15:57:57.941Z"
+  },
+  {
+    "id": "17673801630010.3255939374326984",
+    "userId": "1767380031508",
+    "title": "Ride created successfully",
+    "message": "Your ride from Kailashi Hospital, Meerut to St. Francis Convent School on 2026-11-03 has been created.",
+    "read": true,
+    "createdAt": "2026-01-02T18:56:03.001Z"
+  },
+  {
+    "id": "17673801895740.6416325741392297",
+    "userId": "1767380031508",
+    "title": "Booking Confirmed",
+    "message": "Your booking for Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 is confirmed.",
+    "read": true,
+    "createdAt": "2026-01-02T18:56:29.574Z"
+  },
+  {
+    "id": "17673801895740.30089732730987806",
+    "userId": "1767196536305",
+    "title": "New Booking",
+    "message": "Mausam Singh booked 1 seat(s) for your ride from Kailashi Hospital, Meerut to Galgotias University.",
+    "read": false,
+    "createdAt": "2026-01-02T18:56:29.574Z"
+  },
+  {
+    "id": "17673802329270.8008645941746533",
+    "userId": "1767380031508",
+    "title": "Booking Cancelled",
+    "message": "Your booking has been cancelled. Reason: Aise hi",
+    "read": true,
+    "createdAt": "2026-01-02T18:57:12.927Z"
+  },
+  {
+    "id": "17673802329270.9392151164116449",
+    "userId": "1767196536305",
+    "title": "Booking Cancelled",
+    "message": "A passenger cancelled their booking for your ride from Kailashi Hospital, Meerut to Galgotias University.",
+    "read": false,
+    "createdAt": "2026-01-02T18:57:12.927Z"
+  },
+  {
+    "id": "17673802905870.5573589447196616",
+    "userId": "1767380274021",
+    "title": "Booking Confirmed",
+    "message": "Your booking for Kailashi Hospital, Meerut to St. Francis Convent School on 2026-11-03 is confirmed.",
+    "read": true,
+    "createdAt": "2026-01-02T18:58:10.587Z"
+  },
+  {
+    "id": "17673802905870.08364181766005241",
+    "userId": "1767380031508",
+    "title": "New Booking",
+    "message": "Anupam Mishra booked 1 seat(s) for your ride from Kailashi Hospital, Meerut to St. Francis Convent School.",
+    "read": false,
+    "createdAt": "2026-01-02T18:58:10.587Z"
+  },
+  {
+    "id": "17681183361980.06862845572532272",
+    "userId": "1768118302938",
+    "title": "Ride created successfully",
+    "message": "Your ride from Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 has been created.",
+    "read": true,
+    "createdAt": "2026-01-11T07:58:56.198Z"
+  },
+  {
+    "id": "17681184994510.844515645585802",
+    "userId": "1768118437103",
+    "title": "Booking Confirmed",
+    "message": "Your booking for Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 is confirmed.",
+    "read": true,
+    "createdAt": "2026-01-11T08:01:39.451Z"
+  },
+  {
+    "id": "17681184994510.13837622609472233",
+    "userId": "1768118302938",
+    "title": "New Booking",
+    "message": "Mausam Singh booked 1 seat(s) for your ride from Kailashi Hospital, Meerut to Galgotias University.",
+    "read": true,
+    "createdAt": "2026-01-11T08:01:39.451Z"
+  },
+  {
+    "id": "17681185303390.12098704541823824",
+    "userId": "1768118302938",
+    "title": "New Message",
+    "message": "Mausam Singh sent you a message",
+    "read": true,
+    "createdAt": "2026-01-11T08:02:10.339Z"
+  },
+  {
+    "id": "17681185660490.308310443289757",
+    "userId": "1768118437103",
+    "title": "New Message",
+    "message": "Anupam Mishra sent you a message",
+    "read": true,
+    "createdAt": "2026-01-11T08:02:46.049Z"
+  },
+  {
+    "id": "17681197912030.8349842456332242",
+    "userId": "1768118437103",
+    "title": "Ride Cancelled",
+    "message": "The ride from Kailashi Hospital, Meerut to Galgotias University on 2026-11-24 has been cancelled. Reason: No going",
+    "read": true,
+    "createdAt": "2026-01-11T08:23:11.203Z"
+  },
+  {
+    "id": "17681197912040.02637727461852135",
+    "userId": "1768118302938",
+    "title": "Ride Cancelled",
+    "message": "Your ride from Kailashi Hospital, Meerut to Galgotias University has been cancelled.",
+    "read": true,
+    "createdAt": "2026-01-11T08:23:11.204Z"
+  },
+  {
+    "id": "17681198396960.06676408745662021",
+    "userId": "1768118302938",
+    "title": "Ride created successfully",
+    "message": "Your ride from Kailashi Hospital, Meerut to New Delhi Metro Station on 2026-01-11 has been created.",
+    "read": true,
+    "createdAt": "2026-01-11T08:23:59.696Z"
+  },
+  {
+    "id": "17681198781500.17552676574362014",
+    "userId": "1768118437103",
+    "title": "Booking Confirmed",
+    "message": "Your booking for Kailashi Hospital, Meerut to New Delhi Metro Station on 2026-01-11 is confirmed.",
+    "read": true,
+    "createdAt": "2026-01-11T08:24:38.150Z"
+  },
+  {
+    "id": "17681198781500.7449743167064469",
+    "userId": "1768118302938",
+    "title": "New Booking",
+    "message": "Mausam Singh booked 1 seat(s) for your ride from Kailashi Hospital, Meerut to New Delhi Metro Station.",
+    "read": false,
+    "createdAt": "2026-01-11T08:24:38.150Z"
+  }
+]

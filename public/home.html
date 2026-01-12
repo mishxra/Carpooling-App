@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - CarPool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🚗 CarPool</h1>
+            <div class="nav-links">
+                <span id="userName"></span>
+                <a href="profile.html">Profile</a>
+                <a href="notifications.html" id="notifLink">
+                    Notifications <span id="notifBadge" class="badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="dashboard">
+            <h2>What would you like to do?</h2>
+            
+            <div class="action-cards">
+                <div class="card" onclick="location.href='search.html'">
+                    <div class="card-icon">🔍</div>
+                    <h3>Find a Ride</h3>
+                    <p>Search for available rides to your destination</p>
+                </div>
+                
+                <div class="card" onclick="location.href='create-ride.html'">
+                    <div class="card-icon">➕</div>
+                    <h3>Offer a Ride</h3>
+                    <p>Create a new ride and help others commute</p>
+                </div>
+                
+                <div class="card" onclick="location.href='my-rides.html'">
+                    <div class="card-icon">📋</div>
+                    <h3>My Rides</h3>
+                    <p>View your rides and bookings</p>
+                </div>
+                
+                <div class="card" onclick="location.href='chat.html'">
+                    <div class="card-icon">💬</div>
+                    <h3>Messages</h3>
+                    <p>Chat with drivers and passengers</p>
+                </div>
+                
+                <div class="card admin-only" onclick="location.href='admin.html'" style="display: none;">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Admin Panel</h3>
+                    <p>Manage users, rides, and reports</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="toast.js"></script>
+    <script>
+        // Show admin panel only for admin users
+        const user = checkAuth();
+        if (user && user.isAdmin) {
+            document.querySelector('.admin-only').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Rides - CarPool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🚗 CarPool</h1>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="notifications.html" id="notifLink">
+                    Notifications <span id="notifBadge" class="badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="my-rides-container">
+            <h2>My Rides</h2>
+            
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('offered')">Rides I'm Offering</button>
+                <button class="tab" onclick="showTab('booked')">Rides I've Booked</button>
+            </div>
+            
+            <div id="offeredRides" class="rides-list">
+                <p class="info-msg">Loading your rides...</p>
+            </div>
+            
+            <div id="bookedRides" class="rides-list" style="display: none;">
+                <p class="info-msg">Loading your bookings...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script src="toast.js"></script>
+    <script src="my-rides.js"></script>
+</body>
+</html>
